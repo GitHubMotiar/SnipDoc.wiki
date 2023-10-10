@@ -1,3 +1,10 @@
+# Table of Content
+1. [Introduction](#Introduction)
+2. [Type of Snips](#Type-of-Snips)
+3. [Capture a Snip](#Capture-a-Snip)
+4. [Annotate your Snip](#Annotate-your-Snip)
+5. [Save your Snip](#Save-your-Snip)
+
 # INTRODUCTION
 Snipping tool is a Microsoft Windows screenshot utility. The tool allows users to take still screenshots of an open window, rectangular areas, a free-form area or the entire screen. Snips can be annotated using a mouse or a tablet stored as an image file (PNG, GIF, JPEG). With snipping tool you can edit image of the snapshots with different colored pen, an eraser and a highlighter.
 
@@ -40,7 +47,7 @@ After you capture a snip, you can draw on or around it by selecting **Pen** or *
 
 2. In the **‘Save As’** box, time the file name, location and type and then select **‘Save’**
 
-[reharehman2013@gmail.com](mailto:rehanrehman2013@gmail.com)
+Contact me: [rehanrehman2013@gmail.com](mailto:rehanrehman2013@gmail.com)
 
 
 

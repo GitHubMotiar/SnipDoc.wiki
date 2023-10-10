@@ -47,6 +47,13 @@ After you capture a snip, you can draw on or around it by selecting **Pen** or *
 
 2. In the **‘Save As’** box, time the file name, location and type and then select **‘Save’**
 
+See the video below to learn other features of Snipping Tool in more detail 
+
+<div align="left>
+            <a href=https://www.youtube.com/watch?v=5sphoFKPQDw> 
+           </a>
+</div>
+
 Contact me: [rehanrehman2013@gmail.com](mailto:rehanrehman2013@gmail.com)
 
 

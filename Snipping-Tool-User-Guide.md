@@ -40,6 +40,8 @@ After you capture a snip, you can draw on or around it by selecting **Pen** or *
 
 2. In the **‘Save As’** box, time the file name, location and type and then select **‘Save’**
 
+[reharehman2013@gmail.com](mailto:rehanrehman2013@gmail.com)
+
 
 
 

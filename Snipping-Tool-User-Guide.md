@@ -50,7 +50,7 @@ After you capture a snip, you can draw on or around it by selecting **Pen** or *
 See the video below to learn other features of Snipping Tool in more detail 
 
 <div align="left>
-            <a href=https://www.youtube.com/watch?v=5sphoFKPQDw> 
+            <a href="https://www.youtube.com/watch?v=5sphoFKPQDw>" 
            </a>
 </div>
 
